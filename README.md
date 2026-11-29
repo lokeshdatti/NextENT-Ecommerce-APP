@@ -233,4 +233,6 @@ ShopEase utilizes `SharedPreferences` via a dedicated `StorageService` layer to 
 - **Push Notifications**: Integrate Firebase Cloud Messaging (FCM) for live shipping status updates and promotional alerts.
   🎥 Live Project Demo
 
-▶️ Watch Live Demo
+## 🎥 Live Project Demo
+
+[▶️ Watch Live Demo](./Live%20Demo.mp4)
