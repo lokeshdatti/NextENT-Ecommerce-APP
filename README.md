@@ -231,5 +231,7 @@ ShopEase utilizes `SharedPreferences` via a dedicated `StorageService` layer to 
 - **Wishlist & Favorites**: Add a personalized wishlist tab with instant toggle actions.
 - **Customer Reviews & Ratings**: Allow users to leave product feedback and star ratings.
 - **Push Notifications**: Integrate Firebase Cloud Messaging (FCM) for live shipping status updates and promotional alerts.
-  🎥 Live Project Demo
+## 📱 Android App
+
+[⬇️ Download Android APK](./app-release.apk)
 
